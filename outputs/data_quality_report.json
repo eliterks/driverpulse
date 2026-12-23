@@ -1,12 +1,12 @@
 {
   "trips": {
-    "rows_loaded": 220,
+    "rows_loaded": 12,
     "duplicates_dropped": 0,
     "nulls_found": 0,
     "outliers_clipped": 0
   },
   "drivers": {
-    "rows_loaded": 210,
+    "rows_loaded": 10,
     "duplicates_dropped": 0,
     "nulls_found": 0,
     "outliers_clipped": 0
@@ -24,13 +24,13 @@
     "outliers_clipped": 0
   },
   "earnings": {
-    "rows_loaded": 221,
+    "rows_loaded": 14,
     "duplicates_dropped": 0,
     "nulls_found": 0,
     "outliers_clipped": 0
   },
   "goals": {
-    "rows_loaded": 210,
+    "rows_loaded": 20,
     "duplicates_dropped": 0,
     "nulls_found": 0,
     "outliers_clipped": 0

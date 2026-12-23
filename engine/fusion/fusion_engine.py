@@ -19,7 +19,7 @@ logger = logging.getLogger(__name__)
 # ---------------------------------------------------------------------------
 # Fusion parameters — named constants
 # ---------------------------------------------------------------------------
-TEMPORAL_OVERLAP_SEC = 10.0          # events within 10 s are considered overlapping
+TEMPORAL_OVERLAP_SEC = 3.0           # tuned +-3s window (reduces false positives vs +-10s)
 MOTION_WEIGHT = 0.6
 AUDIO_WEIGHT = 0.4
 
