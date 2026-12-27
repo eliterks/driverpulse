@@ -10,7 +10,7 @@
 ##  Links
 
 - **Live Demo**: [Link](https://driverpulse-n2io.vercel.app/)
-- **Demo Video**: [Video](https://drive.google.com/file/d/1N5GUHxZB1ETf8qi6qS3Z2T0y6Ii4_2lL/view?usp=sharing)
+- **Demo Video**: [Video](https://youtu.be/BPtmXc2awUw?si=sSZVB1APiwdKtGc5)
 
 ---
 
